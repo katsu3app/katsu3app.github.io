@@ -10,6 +10,7 @@ title: katsu3app
 
 - ころがりブロック
   - [プライバシーポリシー / Privacy Policy](korogari-block/privacy/)
+  - [利用規約 / Terms of Use](korogari-block/terms/)
   - [特定商取引法に基づく表記](korogari-block/tokushoho/)
 
 ## お問い合わせ / Contact

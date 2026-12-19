@@ -9,7 +9,7 @@ permalink: /korogari-block/privacy/
 
 施行日：2026年12月19日
 
-katsu3app（以下「開発者」）は、スマートフォン向けゲーム「ころがりブロック」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。
+katsu3app（以下「開発者」）は、スマートフォン向けゲーム「ころがりブロック」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。本アプリの利用条件は、[利用規約](../terms/)をご覧ください。
 
 ## 1. 開発者と連絡先
 
@@ -53,7 +53,7 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 本アプリは、無料で遊べるようにするため、広告を表示します。
 
 - iOS では、広告IDを使う前に、OS の「トラッキングの許可」の画面で確認します。許可しない場合も本アプリは遊べます。その場合、利用者の興味に合わせた広告（パーソナライズド広告）は表示されません。
-- 欧州経済領域（EEA）、英国、スイスなど同意が必要な地域では、Google の同意管理ツール（User Messaging Platform）で、広告と分析のための情報の利用について同意を確認します。同意しない場合も本アプリは遊べます。同意の内容は、本アプリの「せってい」からいつでも変更できます。
+- スイスなど、法律で同意が必要な国と地域では、Google の同意管理ツール（User Messaging Platform）で、広告と分析のための情報の利用について同意を確認します。同意しない場合も本アプリは遊べます。同意の内容は、本アプリの「せってい」からいつでも変更できます。
 - Android では、端末の設定から広告IDの削除やリセットができます。
 
 ### 4-2. 分析（Google Analytics for Firebase、Firebase Crashlytics）
@@ -88,7 +88,7 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 - 広告のための情報の利用をやめる：iOS では「設定 > プライバシーとセキュリティ > トラッキング」でオフにできます。Android では端末の設定から広告IDを削除できます。同意が必要な地域では、本アプリの「せってい」から同意を取り消せます。
 - 情報の削除や開示を依頼する：1. のメールアドレスまでご連絡ください。開発者は利用者個人を特定できる情報を持っていないため、Google に送信された情報を利用者ごとに特定できない場合があります。その場合も、できる範囲で対応します。
 
-欧州経済領域、英国、米国カリフォルニア州などにお住まいの方は、それぞれの法律にもとづく権利（アクセス、訂正、削除、処理の制限、異議の申し立て、監督機関への苦情の申し立てなど）を持っています。開発者は、利用者の情報を金銭と引き換えに販売することはありません。パーソナライズド広告のための情報の共有は、上の方法でオフにできます。
+米国カリフォルニア州など、個人情報を保護する法律がある国や地域にお住まいの方は、それぞれの法律にもとづく権利（アクセス、訂正、削除、処理の制限、異議の申し立て、監督機関への苦情の申し立てなど）を持っています。開発者は、利用者の情報を金銭と引き換えに販売することはありません。パーソナライズド広告のための情報の共有は、上の方法でオフにできます。
 
 ## 8. 情報の管理
 
@@ -117,7 +117,7 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 
 Effective date: December 19, 2026
 
-This policy explains how katsu3app ("the developer") handles information in the mobile game "Korogari Block" (ころがりブロック, "the app").
+This policy explains how katsu3app ("the developer") handles information in the mobile game "Korogari Block" (ころがりブロック, "the app"). For the conditions of use, see the [Terms of Use](../terms/).
 
 ## 1. Developer and contact
 
@@ -161,7 +161,7 @@ None of this includes your name or contact details.
 The app shows ads so it can be free to play.
 
 - On iOS, the app asks for permission through the system's App Tracking Transparency prompt before the advertising ID is used. You can still play if you decline; you will then not see ads personalized to your interests.
-- In regions that require consent, such as the European Economic Area, the United Kingdom, and Switzerland, the app asks for your consent to the use of data for ads and analytics through Google's User Messaging Platform. You can still play if you decline, and you can change your choice at any time in the app's settings (せってい).
+- In countries and regions where the law requires consent, such as Switzerland, the app asks for your consent to the use of data for ads and analytics through Google's User Messaging Platform. You can still play if you decline, and you can change your choice at any time in the app's settings (せってい).
 - On Android, you can delete or reset your advertising ID in the device settings.
 
 ### 4-2. Analytics (Google Analytics for Firebase, Firebase Crashlytics)
@@ -196,7 +196,7 @@ The information in section 4 may be processed on servers run by Google LLC and A
 - Stop the use of data for ads: on iOS, turn it off in Settings > Privacy & Security > Tracking. On Android, delete your advertising ID in the device settings. In regions that require consent, withdraw consent in the app's settings (せってい).
 - Ask for deletion of or access to your data: email the address in section 1. Because the developer holds no information that identifies you, it may not be possible to match data sent to Google to you; the developer will still do what it can.
 
-If you live in the European Economic Area, the United Kingdom, California, or another region with data protection laws, you have rights under those laws, such as access, correction, deletion, restriction, objection, and the right to complain to a supervisory authority. The developer does not sell your personal information for money. You can turn off sharing for personalized ads using the options above.
+If you live in California or another place with data protection laws, you have rights under those laws, such as access, correction, deletion, restriction, objection, and the right to complain to a supervisory authority. The developer does not sell your personal information for money. You can turn off sharing for personalized ads using the options above.
 
 ## 8. Security
 
