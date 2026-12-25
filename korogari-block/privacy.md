@@ -41,7 +41,8 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 
 | 送信先 | 送信される情報 | 目的 |
 |---|---|---|
-| Google LLC（Google AdMob、User Messaging Platform） | 広告ID（iOS の IDFA、Android の広告ID）などの端末の識別子、IPアドレス、おおまかな位置（国や地域の程度）、端末の種類、OS のバージョン、言語の設定、広告の表示やタップの記録、同意の選択 | 広告の配信、効果の測定、不正の防止、同意の管理 |
+| Google LLC（Google AdMob、User Messaging Platform） | 広告ID（iOS の IDFA、Android の広告ID）などの端末の識別子、IPアドレス、おおまかな位置（国や地域の程度）、端末の種類、OS のバージョン、言語の設定、広告の表示やタップの記録、アプリの起動や動画の再生などの操作の記録、動作の診断情報（異常終了の記録、起動にかかった時間、動作が止まった割合、電池の消費など）、同意の選択 | 広告の配信、効果の測定、Google による分析とサービスの改善、不正の防止、同意の管理 |
+| Unity Technologies（Unity In-App Purchasing） | 購入の記録（商品、価格、取引ID、レシートなど）、端末やアプリごとの識別子、アプリの起動などの記録、端末の種類、OS のバージョン、言語の設定、IPアドレスから推定した国 | 購入の処理、同じ購入の二重処理の防止、売上の集計、部品の動作に必要な記録 |
 | Apple Inc.（App Store）／ Google LLC（Google Play） | アプリ内課金の購入の記録 | 広告削除の購入と復元 |
 
 送信される情報に、利用者の氏名や連絡先は含まれません。
@@ -62,22 +63,24 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 
 - Google のプライバシーポリシー：https://policies.google.com/privacy
 - Google による広告でのデータの使い方：https://policies.google.com/technologies/ads
+- Unity のプライバシーポリシー：https://unity.com/legal/game-player-and-app-user-privacy-policy
 - Apple のプライバシーポリシー：https://www.apple.com/jp/legal/privacy/
 
 ## 5. 外国への情報の移転
 
-4. の情報は、Google LLC および Apple Inc. が管理する、米国などのサーバーで処理されることがあります。各社は、各国の個人情報保護の制度に対応した保護の措置をとっています。
+4. の情報は、Google LLC、Unity Technologies および Apple Inc. が管理する、米国などのサーバーで処理されることがあります。各社は、各国の個人情報保護の制度に対応した保護の措置をとっています。
 
 ## 6. 情報の保存期間
 
 - 端末内のデータ（3.）：本アプリを削除するまで保存されます。
 - Google AdMob：Google のポリシーにもとづいて保存されます。
+- Unity In-App Purchasing：取引ID などの購入の記録は、二重処理の防止と売上の集計のために、必要な期間保存されます。サービスのログは30日間保存されます。
 
 ## 7. 利用者ができること
 
 - 端末内のデータを消す：本アプリを削除してください。
 - 広告のための情報の利用をやめる：iOS では「設定 > プライバシーとセキュリティ > トラッキング」でオフにできます。Android では端末の設定から広告IDを削除できます。同意が必要な地域では、本アプリの「せってい」から同意を取り消せます。
-- 情報の削除や開示を依頼する：1. のメールアドレスまでご連絡ください。開発者は利用者個人を特定できる情報を持っていないため、Google に送信された情報を利用者ごとに特定できない場合があります。その場合も、できる範囲で対応します。
+- 情報の削除や開示を依頼する：1. のメールアドレスまでご連絡ください。開発者は利用者個人を特定できる情報を持っていないため、Google や Unity に送信された情報を利用者ごとに特定できない場合があります。その場合も、できる範囲で対応し、必要なときは開発者から Unity に削除を依頼します。
 
 米国カリフォルニア州など、個人情報を保護する法律がある国や地域にお住まいの方は、それぞれの法律にもとづく権利（アクセス、訂正、削除、処理の制限、異議の申し立て、監督機関への苦情の申し立てなど）を持っています。開発者は、利用者の情報を金銭と引き換えに販売することはありません。パーソナライズド広告のための情報の共有は、上の方法でオフにできます。
 
@@ -140,7 +143,8 @@ The app includes code from the following third-party services. That code sends i
 
 | Recipient | Information sent | Purpose |
 |---|---|---|
-| Google LLC (Google AdMob, User Messaging Platform) | Device identifiers such as the advertising ID (IDFA on iOS, the advertising ID on Android), IP address, approximate location (country or region), device model, OS version, language, records of ads shown and tapped, your consent choices | Serving and measuring ads, preventing fraud, managing consent |
+| Google LLC (Google AdMob, User Messaging Platform) | Device identifiers such as the advertising ID (IDFA on iOS, the advertising ID on Android), IP address, approximate location (country or region), device model, OS version, language, records of ads shown and tapped, interactions such as app launches and video views, diagnostic information (crash logs, launch time, hang rate, energy use, and so on), your consent choices | Serving and measuring ads, analytics and service improvement by Google, preventing fraud, managing consent |
+| Unity Technologies (Unity In-App Purchasing) | Purchase records (product, price, transaction ID, receipt, and so on), device and app identifiers, session records such as app launches, device model, OS version, language, country estimated from your IP address | Processing purchases, preventing the same purchase from being processed twice, revenue reporting, records needed to run the component |
 | Apple Inc. (App Store) / Google LLC (Google Play) | In-app purchase records | Buying and restoring Remove Ads |
 
 None of this includes your name or contact details.
@@ -161,22 +165,24 @@ The app sells "Remove Ads" as an in-app purchase. Payment is handled by Apple or
 
 - Google Privacy Policy: https://policies.google.com/privacy
 - How Google uses data in ads: https://policies.google.com/technologies/ads
+- Unity Privacy Policy: https://unity.com/legal/game-player-and-app-user-privacy-policy
 - Apple Privacy Policy: https://www.apple.com/legal/privacy/
 
 ## 5. International transfers
 
-The information in section 4 may be processed on servers run by Google LLC and Apple Inc. in the United States and other countries. Both companies apply safeguards that meet the data protection rules of the countries concerned.
+The information in section 4 may be processed on servers run by Google LLC, Unity Technologies, and Apple Inc. in the United States and other countries. These companies apply safeguards that meet the data protection rules of the countries concerned.
 
 ## 6. How long information is kept
 
 - Data on your device (section 3): until you delete the app.
 - Google AdMob: kept under Google's policies.
+- Unity In-App Purchasing: purchase records such as the transaction ID are kept as long as needed to prevent duplicate processing and for revenue reporting. Service logs are kept for 30 days.
 
 ## 7. Your choices and rights
 
 - Delete the data on your device: delete the app.
 - Stop the use of data for ads: on iOS, turn it off in Settings > Privacy & Security > Tracking. On Android, delete your advertising ID in the device settings. In regions that require consent, withdraw consent in the app's settings (せってい).
-- Ask for deletion of or access to your data: email the address in section 1. Because the developer holds no information that identifies you, it may not be possible to match data sent to Google to you; the developer will still do what it can.
+- Ask for deletion of or access to your data: email the address in section 1. Because the developer holds no information that identifies you, it may not be possible to match data sent to Google or Unity to you; the developer will still do what it can, including asking Unity to delete data when needed.
 
 If you live in California or another place with data protection laws, you have rights under those laws, such as access, correction, deletion, restriction, objection, and the right to complain to a supervisory authority. The developer does not sell your personal information for money. You can turn off sharing for personalized ads using the options above.
 
