@@ -7,7 +7,7 @@ permalink: /korogari-block/privacy/
 
 # ころがりブロック プライバシーポリシー
 
-施行日：2026年12月19日
+施行日：2026年12月19日（2026年12月25日改定）
 
 katsu3app（以下「開発者」）は、スマートフォン向けゲーム「ころがりブロック」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。本アプリの利用条件は、[利用規約](../terms/)をご覧ください。
 
@@ -42,8 +42,6 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 | 送信先 | 送信される情報 | 目的 |
 |---|---|---|
 | Google LLC（Google AdMob、User Messaging Platform） | 広告ID（iOS の IDFA、Android の広告ID）などの端末の識別子、IPアドレス、おおまかな位置（国や地域の程度）、端末の種類、OS のバージョン、言語の設定、広告の表示やタップの記録、同意の選択 | 広告の配信、効果の測定、不正の防止、同意の管理 |
-| Google LLC（Google Analytics for Firebase） | アプリごとの識別子（アプリインスタンスID）、広告ID（取得を許可された場合）、起動・画面の切り替え・遊んだ回数などの利用状況、端末の種類、OS のバージョン、おおまかな位置（国や地域の程度） | 利用状況の分析と、アプリの改善 |
-| Google LLC（Firebase Crashlytics） | アプリが異常終了したときの状況（エラーの内容、端末の種類、OS のバージョン、空き容量など）、Crashlytics のインストールID | 不具合の調査と修正 |
 | Apple Inc.（App Store）／ Google LLC（Google Play） | アプリ内課金の購入の記録 | 広告削除の購入と復元 |
 
 送信される情報に、利用者の氏名や連絡先は含まれません。
@@ -53,22 +51,17 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 本アプリは、無料で遊べるようにするため、広告を表示します。
 
 - iOS では、広告IDを使う前に、OS の「トラッキングの許可」の画面で確認します。許可しない場合も本アプリは遊べます。その場合、利用者の興味に合わせた広告（パーソナライズド広告）は表示されません。
-- スイスなど、法律で同意が必要な国と地域では、Google の同意管理ツール（User Messaging Platform）で、広告と分析のための情報の利用について同意を確認します。同意しない場合も本アプリは遊べます。同意の内容は、本アプリの「せってい」からいつでも変更できます。
+- スイスなど、法律で同意が必要な国と地域では、Google の同意管理ツール（User Messaging Platform）で、広告のための情報の利用について同意を確認します。同意しない場合も本アプリは遊べます。同意の内容は、本アプリの「せってい」からいつでも変更できます。
 - Android では、端末の設定から広告IDの削除やリセットができます。
 
-### 4-2. 分析（Google Analytics for Firebase、Firebase Crashlytics）
-
-開発者は、これらの情報を、どの画面がよく使われているか、どこで不具合が起きているかを知るためだけに使います。個人を特定する目的では使いません。
-
-### 4-3. アプリ内課金（App Store／Google Play）
+### 4-2. アプリ内課金（App Store／Google Play）
 
 本アプリでは、広告を非表示にする「広告削除」をアプリ内課金で販売しています。支払いは Apple または Google が処理します。開発者が、クレジットカード番号などの支払い情報を受け取ることはありません。本アプリは、購入が完了したかどうかの結果だけを使って、広告削除を有効にします。
 
-### 4-4. 各サービスのプライバシーポリシー
+### 4-3. 各サービスのプライバシーポリシー
 
 - Google のプライバシーポリシー：https://policies.google.com/privacy
 - Google による広告でのデータの使い方：https://policies.google.com/technologies/ads
-- Firebase のプライバシーとセキュリティ：https://firebase.google.com/support/privacy
 - Apple のプライバシーポリシー：https://www.apple.com/jp/legal/privacy/
 
 ## 5. 外国への情報の移転
@@ -78,8 +71,6 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 ## 6. 情報の保存期間
 
 - 端末内のデータ（3.）：本アプリを削除するまで保存されます。
-- Google Analytics for Firebase：利用者ごとのデータは、2か月で削除される設定にしています。
-- Firebase Crashlytics：異常終了の記録は、90日で削除されます。
 - Google AdMob：Google のポリシーにもとづいて保存されます。
 
 ## 7. 利用者ができること
@@ -115,7 +106,7 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 
 # Korogari Block Privacy Policy
 
-Effective date: December 19, 2026
+Effective date: December 19, 2026 (revised December 25, 2026)
 
 This policy explains how katsu3app ("the developer") handles information in the mobile game "Korogari Block" (ころがりブロック, "the app"). For the conditions of use, see the [Terms of Use](../terms/).
 
@@ -150,8 +141,6 @@ The app includes code from the following third-party services. That code sends i
 | Recipient | Information sent | Purpose |
 |---|---|---|
 | Google LLC (Google AdMob, User Messaging Platform) | Device identifiers such as the advertising ID (IDFA on iOS, the advertising ID on Android), IP address, approximate location (country or region), device model, OS version, language, records of ads shown and tapped, your consent choices | Serving and measuring ads, preventing fraud, managing consent |
-| Google LLC (Google Analytics for Firebase) | App instance ID, advertising ID (if you allow it), usage such as launches, screen changes, and number of plays, device model, OS version, approximate location (country or region) | Understanding how the app is used and improving it |
-| Google LLC (Firebase Crashlytics) | Crash details (error, device model, OS version, free storage, and so on), Crashlytics installation ID | Investigating and fixing bugs |
 | Apple Inc. (App Store) / Google LLC (Google Play) | In-app purchase records | Buying and restoring Remove Ads |
 
 None of this includes your name or contact details.
@@ -161,22 +150,17 @@ None of this includes your name or contact details.
 The app shows ads so it can be free to play.
 
 - On iOS, the app asks for permission through the system's App Tracking Transparency prompt before the advertising ID is used. You can still play if you decline; you will then not see ads personalized to your interests.
-- In countries and regions where the law requires consent, such as Switzerland, the app asks for your consent to the use of data for ads and analytics through Google's User Messaging Platform. You can still play if you decline, and you can change your choice at any time in the app's settings (せってい).
+- In countries and regions where the law requires consent, such as Switzerland, the app asks for your consent to the use of data for ads through Google's User Messaging Platform. You can still play if you decline, and you can change your choice at any time in the app's settings (せってい).
 - On Android, you can delete or reset your advertising ID in the device settings.
 
-### 4-2. Analytics (Google Analytics for Firebase, Firebase Crashlytics)
-
-The developer uses this information only to see which screens are used and where bugs happen, never to identify you.
-
-### 4-3. In-app purchases (App Store / Google Play)
+### 4-2. In-app purchases (App Store / Google Play)
 
 The app sells "Remove Ads" as an in-app purchase. Payment is handled by Apple or Google. The developer never receives your payment details, such as credit card numbers; the app only uses the result of whether the purchase was completed to turn off ads.
 
-### 4-4. Third-party privacy policies
+### 4-3. Third-party privacy policies
 
 - Google Privacy Policy: https://policies.google.com/privacy
 - How Google uses data in ads: https://policies.google.com/technologies/ads
-- Firebase privacy and security: https://firebase.google.com/support/privacy
 - Apple Privacy Policy: https://www.apple.com/legal/privacy/
 
 ## 5. International transfers
@@ -186,8 +170,6 @@ The information in section 4 may be processed on servers run by Google LLC and A
 ## 6. How long information is kept
 
 - Data on your device (section 3): until you delete the app.
-- Google Analytics for Firebase: user-level data is set to be deleted after 2 months.
-- Firebase Crashlytics: crash records are deleted after 90 days.
 - Google AdMob: kept under Google's policies.
 
 ## 7. Your choices and rights
