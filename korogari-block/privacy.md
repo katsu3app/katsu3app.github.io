@@ -42,7 +42,7 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 | 送信先 | 送信される情報 | 目的 |
 |---|---|---|
 | Google LLC（Google AdMob、User Messaging Platform） | 広告ID（iOS の IDFA、Android の広告ID）などの端末の識別子、IPアドレス、おおまかな位置（国や地域の程度）、端末の種類、OS のバージョン、言語の設定、広告の表示やタップの記録、アプリの起動や動画の再生などの操作の記録、動作の診断情報（異常終了の記録、起動にかかった時間、動作が止まった割合、電池の消費など）、同意の選択 | 広告の配信、効果の測定、Google による分析とサービスの改善、不正の防止、同意の管理 |
-| Unity Technologies（Unity In-App Purchasing） | 購入の記録（商品、価格、取引ID、レシートなど）、端末やアプリごとの識別子、アプリの起動などの記録、端末の種類、OS のバージョン、言語の設定、IPアドレスから推定した国 | 購入の処理、同じ購入の二重処理の防止、売上の集計、部品の動作に必要な記録 |
+| Unity Technologies（Unity In-App Purchasing） | 購入の記録（商品、価格、取引ID、レシートなど）、端末やアプリごとの識別子、アプリの起動などの記録、端末の種類、OS のバージョン、言語の設定、端末の起動時刻、ストレージの総容量、アプリのインストール日時、IPアドレスから推定した国 | 購入の処理、同じ購入の二重処理の防止、売上の集計、部品の動作に必要な記録 |
 | Apple Inc.（App Store）／ Google LLC（Google Play） | アプリ内課金の購入の記録 | 広告削除の購入と復元 |
 
 送信される情報に、利用者の氏名や連絡先は含まれません。
@@ -144,7 +144,7 @@ The app includes code from the following third-party services. That code sends i
 | Recipient | Information sent | Purpose |
 |---|---|---|
 | Google LLC (Google AdMob, User Messaging Platform) | Device identifiers such as the advertising ID (IDFA on iOS, the advertising ID on Android), IP address, approximate location (country or region), device model, OS version, language, records of ads shown and tapped, interactions such as app launches and video views, diagnostic information (crash logs, launch time, hang rate, energy use, and so on), your consent choices | Serving and measuring ads, analytics and service improvement by Google, preventing fraud, managing consent |
-| Unity Technologies (Unity In-App Purchasing) | Purchase records (product, price, transaction ID, receipt, and so on), device and app identifiers, session records such as app launches, device model, OS version, language, country estimated from your IP address | Processing purchases, preventing the same purchase from being processed twice, revenue reporting, records needed to run the component |
+| Unity Technologies (Unity In-App Purchasing) | Purchase records (product, price, transaction ID, receipt, and so on), device and app identifiers, session records such as app launches, device model, OS version, language, device boot time, total storage capacity, app installation date and time, country estimated from your IP address | Processing purchases, preventing the same purchase from being processed twice, revenue reporting, records needed to run the component |
 | Apple Inc. (App Store) / Google LLC (Google Play) | In-app purchase records | Buying and restoring Remove Ads |
 
 None of this includes your name or contact details.
