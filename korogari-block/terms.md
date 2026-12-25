@@ -14,7 +14,6 @@ permalink: /korogari-block/terms/
 ## 1. ストアの規約との関係
 
 - iOS 版には、Apple の「使用許諾契約（標準 EULA）」が適用されます。本規約は、標準 EULA を補うものです。両者の内容が食い違うときは、標準 EULA が優先します。
-- Android 版には、Google Play の利用規約もあわせて適用されます。
 
 ## 2. 提供する国と地域
 
@@ -32,7 +31,7 @@ permalink: /korogari-block/terms/
 
 ## 5. 広告削除の購入（iOS 版のみ）
 
-- iOS 版では、「広告削除」を App Store のアプリ内課金で購入できます。Android 版では販売していません。購入すると、バナー広告と、プレイの合間の広告が表示されなくなります。報酬つきの広告は、利用者が自分で選んで再生したときだけ表示されます。
+- iOS 版では、「広告削除」を App Store のアプリ内課金で購入できます。購入すると、バナー広告と、プレイの合間の広告が表示されなくなります。報酬つきの広告は、利用者が自分で選んで再生したときだけ表示されます。
 - 代金の支払いと返金は、Apple の手続きと規約にしたがいます。返金を希望するときは、Apple の窓口にお申し込みください。
 - 本アプリを入れ直したときや機種変更のときは、同じ Apple ID で「購入を復元」を行うと、広告削除が戻ります。
 
@@ -94,7 +93,6 @@ These terms of use ("the Terms") set out the conditions for using the mobile gam
 ## 1. Relationship to the store terms
 
 - The iOS version is licensed under Apple's Licensed Application End User License Agreement (Standard EULA). The Terms supplement the Standard EULA; if they conflict, the Standard EULA prevails.
-- The Android version is also subject to the Google Play Terms of Service.
 
 ## 2. Where the app is offered
 
@@ -112,7 +110,7 @@ The app is offered only in the countries and regions the developer selects in ea
 
 ## 5. Buying Remove Ads (iOS version only)
 
-- In the iOS version, "Remove Ads" can be bought as an in-app purchase on the App Store. It removes banner ads and the ads shown between plays. Rewarded ads still appear, but only when you choose to watch one. Remove Ads is not sold in the Android version.
+- In the iOS version, "Remove Ads" can be bought as an in-app purchase on the App Store. It removes banner ads and the ads shown between plays. Rewarded ads still appear, but only when you choose to watch one.
 - Payment and refunds follow Apple's procedures and terms. To ask for a refund, contact Apple.
 - If you reinstall the app or change devices, use "Restore Purchases" with the same Apple ID to get Remove Ads back.
 
