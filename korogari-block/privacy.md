@@ -31,7 +31,7 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 - ハイスコア、コイン、デイリーミッションの進み具合、購入した見た目（うさぎの色、ブロックの色、空のテーマなど）
 - 設定（BGM・効果音・振動のオン／オフ、曲の選択など）
 - 途中まで遊んだゲームの状態（「つづきから」用）
-- 広告削除を購入したかどうか
+- 広告削除を購入したかどうか（iOS 版のみ）
 
 これらの情報は開発者に送信されません。本アプリを削除すると、端末内のデータも消えます。
 
@@ -42,8 +42,8 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 | 送信先 | 送信される情報 | 目的 |
 |---|---|---|
 | Google LLC（Google AdMob、User Messaging Platform） | 広告ID（iOS の IDFA、Android の広告ID）などの端末の識別子、IPアドレス、おおまかな位置（国や地域の程度）、端末の種類、OS のバージョン、言語の設定、広告の表示やタップの記録、アプリの起動や動画の再生などの操作の記録、動作の診断情報（異常終了の記録、起動にかかった時間、動作が止まった割合、電池の消費など）、同意の選択 | 広告の配信、効果の測定、Google による分析とサービスの改善、不正の防止、同意の管理 |
-| Unity Technologies（Unity In-App Purchasing） | 購入の記録（商品、価格、取引ID、レシートなど）、端末やアプリごとの識別子、アプリの起動などの記録、端末の種類、OS のバージョン、言語の設定、端末の起動時刻、ストレージの総容量、アプリのインストール日時、IPアドレスから推定した国 | 購入の処理、同じ購入の二重処理の防止、売上の集計、部品の動作に必要な記録 |
-| Apple Inc.（App Store）／ Google LLC（Google Play） | アプリ内課金の購入の記録 | 広告削除の購入と復元 |
+| Unity Technologies（Unity In-App Purchasing）※iOS 版のみ | 購入の記録（商品、価格、取引ID、レシートなど）、端末やアプリごとの識別子、アプリの起動などの記録、端末の種類、OS のバージョン、言語の設定、端末の起動時刻、ストレージの総容量、アプリのインストール日時、IPアドレスから推定した国 | 購入の処理、同じ購入の二重処理の防止、売上の集計、部品の動作に必要な記録 |
+| Apple Inc.（App Store）※iOS 版のみ | アプリ内課金の購入の記録 | 広告削除の購入と復元 |
 
 送信される情報に、利用者の氏名や連絡先は含まれません。
 
@@ -55,9 +55,9 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 - スイスなど、法律で同意が必要な国と地域では、Google の同意管理ツール（User Messaging Platform）で、広告のための情報の利用について同意を確認します。同意しない場合も本アプリは遊べます。同意の内容は、本アプリの「せってい」からいつでも変更できます。
 - Android では、端末の設定から広告IDの削除やリセットができます。
 
-### 4-2. アプリ内課金（App Store／Google Play）
+### 4-2. アプリ内課金（iOS 版のみ）
 
-本アプリでは、広告を非表示にする「広告削除」をアプリ内課金で販売しています。支払いは Apple または Google が処理します。開発者が、クレジットカード番号などの支払い情報を受け取ることはありません。本アプリは、購入が完了したかどうかの結果だけを使って、広告削除を有効にします。
+iOS 版では、広告を非表示にする「広告削除」をアプリ内課金で販売しています。支払いは Apple が処理します。開発者が、クレジットカード番号などの支払い情報を受け取ることはありません。本アプリは、購入が完了したかどうかの結果だけを使って、広告削除を有効にします。Android 版には、アプリ内課金はありません。
 
 ### 4-3. 各サービスのプライバシーポリシー
 
@@ -74,7 +74,7 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 
 - 端末内のデータ（3.）：本アプリを削除するまで保存されます。
 - Google AdMob：Google のポリシーにもとづいて保存されます。
-- Unity In-App Purchasing：取引ID などの購入の記録は、二重処理の防止と売上の集計のために、必要な期間保存されます。サービスのログは30日間保存されます。
+- Unity In-App Purchasing（iOS 版のみ）：取引ID などの購入の記録は、二重処理の防止と売上の集計のために、必要な期間保存されます。サービスのログは30日間保存されます。
 
 ## 7. 利用者ができること
 
@@ -133,7 +133,7 @@ The app stores the following only on your device:
 - High scores, coins, daily mission progress, and cosmetics you have bought (bunny colors, block colors, sky themes, and so on)
 - Settings (music, sound effects, and vibration on or off, track choice, and so on)
 - The state of an unfinished game, so you can continue it
-- Whether you have bought Remove Ads
+- Whether you have bought Remove Ads (iOS version only)
 
 None of this is sent to the developer. Deleting the app deletes this data.
 
@@ -144,8 +144,8 @@ The app includes code from the following third-party services. That code sends i
 | Recipient | Information sent | Purpose |
 |---|---|---|
 | Google LLC (Google AdMob, User Messaging Platform) | Device identifiers such as the advertising ID (IDFA on iOS, the advertising ID on Android), IP address, approximate location (country or region), device model, OS version, language, records of ads shown and tapped, interactions such as app launches and video views, diagnostic information (crash logs, launch time, hang rate, energy use, and so on), your consent choices | Serving and measuring ads, analytics and service improvement by Google, preventing fraud, managing consent |
-| Unity Technologies (Unity In-App Purchasing) | Purchase records (product, price, transaction ID, receipt, and so on), device and app identifiers, session records such as app launches, device model, OS version, language, device boot time, total storage capacity, app installation date and time, country estimated from your IP address | Processing purchases, preventing the same purchase from being processed twice, revenue reporting, records needed to run the component |
-| Apple Inc. (App Store) / Google LLC (Google Play) | In-app purchase records | Buying and restoring Remove Ads |
+| Unity Technologies (Unity In-App Purchasing), iOS version only | Purchase records (product, price, transaction ID, receipt, and so on), device and app identifiers, session records such as app launches, device model, OS version, language, device boot time, total storage capacity, app installation date and time, country estimated from your IP address | Processing purchases, preventing the same purchase from being processed twice, revenue reporting, records needed to run the component |
+| Apple Inc. (App Store), iOS version only | In-app purchase records | Buying and restoring Remove Ads |
 
 None of this includes your name or contact details.
 
@@ -157,9 +157,9 @@ The app shows ads so it can be free to play.
 - In countries and regions where the law requires consent, such as Switzerland, the app asks for your consent to the use of data for ads through Google's User Messaging Platform. You can still play if you decline, and you can change your choice at any time in the app's settings (せってい).
 - On Android, you can delete or reset your advertising ID in the device settings.
 
-### 4-2. In-app purchases (App Store / Google Play)
+### 4-2. In-app purchases (iOS version only)
 
-The app sells "Remove Ads" as an in-app purchase. Payment is handled by Apple or Google. The developer never receives your payment details, such as credit card numbers; the app only uses the result of whether the purchase was completed to turn off ads.
+The iOS version sells "Remove Ads" as an in-app purchase. Payment is handled by Apple. The developer never receives your payment details, such as credit card numbers; the app only uses the result of whether the purchase was completed to turn off ads. The Android version has no in-app purchases.
 
 ### 4-3. Third-party privacy policies
 
@@ -176,7 +176,7 @@ The information in section 4 may be processed on servers run by Google LLC, Unit
 
 - Data on your device (section 3): until you delete the app.
 - Google AdMob: kept under Google's policies.
-- Unity In-App Purchasing: purchase records such as the transaction ID are kept as long as needed to prevent duplicate processing and for revenue reporting. Service logs are kept for 30 days.
+- Unity In-App Purchasing (iOS version only): purchase records such as the transaction ID are kept as long as needed to prevent duplicate processing and for revenue reporting. Service logs are kept for 30 days.
 
 ## 7. Your choices and rights
 

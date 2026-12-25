@@ -7,7 +7,7 @@ permalink: /korogari-block/terms/
 
 # ころがりブロック 利用規約
 
-施行日：2026年12月19日
+施行日：2026年12月19日（2026年12月25日改定）
 
 この利用規約（以下「本規約」）は、katsu3app（以下「開発者」）が提供するスマートフォン向けゲーム「ころがりブロック」（以下「本アプリ」）を利用するときの条件を定めるものです。本規約は、開発者と利用者との間の契約の内容となります。本アプリを利用する前に、本規約をお読みください。
 
@@ -30,11 +30,11 @@ permalink: /korogari-block/terms/
 - コインは、ゲームを遊んだり、ミッションを達成したりすることで手に入ります。お金で購入することはできません。
 - コインと、コインで手に入れた見た目のアイテム（うさぎの色、ブロックの色、空のテーマなど）は、本アプリの中だけで使えるものです。お金や他のサービスのポイントなどに換えたり、他の人に譲ったりすることはできません。
 
-## 5. 広告削除の購入
+## 5. 広告削除の購入（iOS 版のみ）
 
-- 「広告削除」は、App Store または Google Play のアプリ内課金で購入できます。購入すると、バナー広告と、プレイの合間の広告が表示されなくなります。報酬つきの広告は、利用者が自分で選んで再生したときだけ表示されます。
-- 代金の支払いと返金は、Apple または Google の手続きと規約にしたがいます。返金を希望するときは、各ストアの窓口にお申し込みください。
-- 本アプリを入れ直したときや機種変更のときは、同じ Apple ID または Google アカウントで「購入を復元」を行うと、広告削除が戻ります。
+- iOS 版では、「広告削除」を App Store のアプリ内課金で購入できます。Android 版では販売していません。購入すると、バナー広告と、プレイの合間の広告が表示されなくなります。報酬つきの広告は、利用者が自分で選んで再生したときだけ表示されます。
+- 代金の支払いと返金は、Apple の手続きと規約にしたがいます。返金を希望するときは、Apple の窓口にお申し込みください。
+- 本アプリを入れ直したときや機種変更のときは、同じ Apple ID で「購入を復元」を行うと、広告削除が戻ります。
 
 ## 6. データについて
 
@@ -87,7 +87,7 @@ permalink: /korogari-block/terms/
 
 # Korogari Block Terms of Use
 
-Effective date: December 19, 2026
+Effective date: December 19, 2026 (revised December 25, 2026)
 
 These terms of use ("the Terms") set out the conditions for using the mobile game "Korogari Block" (ころがりブロック, "the app") provided by katsu3app ("the developer"). The Terms form the agreement between the developer and you. Please read them before using the app.
 
@@ -110,11 +110,11 @@ The app is offered only in the countries and regions the developer selects in ea
 - Coins are earned by playing and by completing missions. They cannot be bought with money.
 - Coins, and cosmetic items obtained with coins (bunny colors, block colors, sky themes, and so on), can only be used in the app. They cannot be exchanged for money or for points in other services, and cannot be transferred to anyone else.
 
-## 5. Buying Remove Ads
+## 5. Buying Remove Ads (iOS version only)
 
-- "Remove Ads" can be bought as an in-app purchase on the App Store or Google Play. It removes banner ads and the ads shown between plays. Rewarded ads still appear, but only when you choose to watch one.
-- Payment and refunds follow Apple's or Google's procedures and terms. To ask for a refund, contact the store.
-- If you reinstall the app or change devices, use "Restore Purchases" with the same Apple ID or Google account to get Remove Ads back.
+- In the iOS version, "Remove Ads" can be bought as an in-app purchase on the App Store. It removes banner ads and the ads shown between plays. Rewarded ads still appear, but only when you choose to watch one. Remove Ads is not sold in the Android version.
+- Payment and refunds follow Apple's procedures and terms. To ask for a refund, contact Apple.
+- If you reinstall the app or change devices, use "Restore Purchases" with the same Apple ID to get Remove Ads back.
 
 ## 6. Your data
 
