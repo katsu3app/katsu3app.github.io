@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ころがりブロック</title>
+<meta name="claude:search" content="Game landing and support page for the block puzzle Korogari Block, in Japanese and English. Shows how to play, a line-up of a white bunny in different outfits, scenery themes, FAQ and contact. Soft pastel look with rounded lettering.">
+<meta name="description" content="列を消すと盤面がまわり、重力の向きが変わるブロックパズル。A block puzzle where every cleared line spins the board and changes gravity.">
+<meta property="og:title" content="ころがりブロック / Korogari Block">
+<meta property="og:image" content="https://katsu3app.github.io/korogari-block/img/og.jpg">
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
+<style>
+@font-face{font-family:MPR;font-weight:700;font-display:swap;src:url(img/mplus-bold.woff2) format("woff2")}
+@font-face{font-family:MPR;font-weight:900;font-display:swap;src:url(img/mplus-black.woff2) format("woff2")}
+:root{color-scheme:light;--ink:#6e5038;--soft:#8a6448;--pink:#ffc4d6;--deep:#c93a66}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fffaf2;color:var(--ink);font:16px/1.8 "Hiragino Maru Gothic ProN","Hiragino Maru Gothic Pro",MPR,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+html[data-l=ja] #en,html[data-l=en] #ja{display:none}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,p,ol,dl,dd{margin:0;padding:0}
+h2,h3,nav,dt,.catch,.soon,.mail,.row p{font-family:MPR,"Hiragino Maru Gothic ProN",sans-serif;font-weight:900}
+h2{font-size:clamp(28px,6vw,46px);line-height:1.25;text-align:center;text-wrap:balance}
+[lang=ja]{word-break:auto-phrase;line-break:strict}
+header{position:relative;overflow:hidden;background:linear-gradient(#ffc4d6,#ffeedd 78%);padding:12px max(16px,5vw) 0}
+nav{display:flex;flex-wrap:wrap;gap:2px 4px;max-width:1160px;margin:auto;position:relative;z-index:3;font-size:15px}
+nav a{padding:9px 10px;text-decoration:none;border-radius:99px;min-height:44px;display:flex;align-items:center}
+nav a:hover{background:#fff8}
+.lang{margin-left:auto;background:#fffdf8;padding-inline:16px}
+.hero{position:relative;z-index:2;max-width:1160px;margin:auto;display:grid;justify-items:center;text-align:center}
+h1 img{width:min(520px,88vw);margin-top:14px}
+.catch{font-size:clamp(34px,9vw,60px);line-height:1.2;margin-top:10px;-webkit-text-stroke:.2em #fff;paint-order:stroke fill;text-wrap:balance}
+.lead{font-size:17px;max-width:26em;margin:8px auto 0;text-wrap:pretty}
+.soon{display:inline-block;margin-top:14px;padding:8px 20px;border-radius:99px;background:#fffdf8;font-size:15px;line-height:1.5}
+button{appearance:none;border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.star{width:min(330px,74vw);margin-bottom:22px;animation:breathe 3.2s ease-in-out infinite;transform-origin:50% 96%}
+button img{transform-origin:50% 96%}
+.hop img{animation:hop .62s cubic-bezier(.3,.6,.4,1)}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px;border-radius:14px}
+.hill{position:absolute;left:0;bottom:-1px;width:100%;height:150px;z-index:1}
+.blk{position:absolute;z-index:2;width:clamp(44px,9vw,84px)}
+.b1{left:6%;bottom:34px;rotate:-10deg}.b2{right:7%;bottom:50px;rotate:8deg}.b3{right:21%;bottom:12px;width:clamp(32px,6vw,58px);rotate:-14deg}
+.cloud{position:absolute;width:120px;height:36px;border-radius:40px;background:#fffc}
+.cloud::before{content:"";position:absolute;left:26px;bottom:8px;width:60px;height:60px;border-radius:50%;background:inherit;clip-path:inset(0 0 28px)}
+.cloud.a{left:-30px;top:200px}.cloud.b{right:-26px;top:330px;scale:.9}.cloud.c{left:4%;top:520px;scale:.7}
+.band{padding:clamp(52px,8vw,96px) max(16px,5vw)}
+.sub{text-align:center;max-width:34em;margin:12px auto 0;text-wrap:pretty}
+.play{background:#cbeabf}
+ol{list-style:none;max-width:1100px;margin:32px auto 0;display:grid;gap:36px}
+li{text-align:center;max-width:420px;margin:auto}
+li img,.sky img{border:6px solid #fff;background:#fff;box-shadow:0 8px 22px #6e503829}
+li img{border-radius:30px}
+h3{font-size:25px;line-height:1.35;margin-top:16px}
+.note{max-width:36em;margin:36px auto 0;text-align:center;text-wrap:pretty}
+.dress{background:#e6d8ff}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 10px;max-width:1100px;margin:28px auto 0}
+.row button{display:block;width:100%;max-width:240px;margin:auto}
+.row p{text-align:center;font-size:15px;line-height:1.45;margin-top:4px;text-wrap:balance}
+.sky{background:#c9e8ff}
+.sky .row{gap:22px 14px}
+.sky img{border-radius:9.5%/4.6%;max-width:240px;width:100%;margin:auto}
+.sky .row p{margin-top:10px;font-size:17px}
+.support{background:#fff3e4}
+.ask{display:grid;justify-items:center;text-align:center;max-width:860px;margin:0 auto 60px;gap:8px}
+.ask img{width:180px}
+.ask p{margin-top:12px;text-wrap:pretty}
+.mail{display:inline-block;background:#ffc4d6;padding:10px 22px;border-radius:99px;font-size:clamp(17px,4.6vw,21px);text-decoration:none;overflow-wrap:anywhere}
+.mail:hover{background:#ffb0c8}
+dl{max-width:860px;margin:26px auto 0;display:grid;gap:16px}
+dl div{background:#fffdf8;border-radius:26px;padding:20px 22px}
+dt{font-size:18px;line-height:1.5}dd{margin-top:8px}
+footer{background:var(--ink);color:#fff6ea;padding:26px max(16px,5vw) 34px;text-align:center;font-size:14px}
+footer nav{justify-content:center;font-size:15px;margin-bottom:8px}footer nav a{text-decoration:underline;text-underline-offset:4px}footer nav a:hover{background:#fff2}
+@keyframes breathe{50%{transform:scale(1.02,.975)}}
+@keyframes hop{0%{transform:scale(1.1,.84)}35%{transform:translateY(-16%) scale(.95,1.07)}70%{transform:scale(1.08,.9)}100%{transform:none}}
+@media(min-width:760px){
+ .hero{grid-template-columns:1.1fr 1fr;align-items:end;gap:20px}
+ .words{align-self:center;padding-bottom:110px}
+ .star{width:min(440px,40vw);margin-bottom:34px}
+ h1 img{width:min(560px,48vw)}.catch{font-size:clamp(34px,5vw,58px)}
+ .hill{height:170px}.b1{left:3%}.b2{left:44%;right:auto;bottom:40px}.b3{right:4%;bottom:54px}
+ .cloud.a{left:3%;top:90px}.cloud.b{right:4%;top:130px}.cloud.c{left:50%;top:80px}
+ ol{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}li{margin:0}
+ .row{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .ask{grid-template-columns:240px 1fr;align-items:center;text-align:left;gap:30px}.ask h2{text-align:left}.ask img{width:240px}
+}
+@media(max-width:480px){header nav{flex-wrap:nowrap;font-size:clamp(12.5px,3.5vw,14px);gap:0;margin-inline:-8px}header nav a{padding:9px 7px;white-space:nowrap}header .lang{padding-inline:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+<script>
+const NAMES={ja:'ころがりブロック',en:'Korogari Block'};
+function pick(){
+  const m=location.hash.match(/^#(ja|en)(-|$)/),r=document.documentElement;
+  const l=m?m[1]:r.dataset.l||(/^ja/.test(navigator.language)?'ja':'en');
+  r.dataset.l=r.lang=l;document.title=NAMES[l];
+  if(m&&document.body){const e=document.getElementById(location.hash.slice(1));if(e)e.scrollIntoView()}
+}
+pick();addEventListener('hashchange',pick);
+</script>
+</head>
+<body>
+<section class="page" id="ja" lang="ja">
+<header>
+  <nav aria-label="メニュー"><a href="#ja-play">あそびかた</a><a href="#ja-dress">きせかえ</a><a href="#ja-support">サポート</a><a class="lang" href="#en" lang="en">English</a></nav>
+  <div class="hero">
+    <div class="words">
+      <h1><img src="img/logo_ja.webp" width="1040" height="387" alt="ころがりブロック"></h1>
+      <p class="catch">けすと、まわる！</p>
+      <p class="lead">列を消すと、盤面がくるっとまわって、重力の向きが変わるブロックパズルです。</p>
+      <p class="soon">iPhone・Android版を準備中です</p>
+    </div>
+    <button class="star" type="button" aria-label="もちうさをジャンプさせる"><img src="img/hero.webp" width="600" height="800" alt="よろこんでいる白いうさぎのもちうさ"></button>
+  </div>
+  <i class="cloud a"></i><i class="cloud b"></i><i class="cloud c"></i>
+  <svg class="hill" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path fill="#dff1d6" d="M0 90Q330-40 760 70T1200 50V200H0Z"/><path fill="#cbeabf" d="M0 140Q420 40 800 110T1200 100V200H0Z"/></svg>
+  <img class="blk b1" src="img/block1.webp" alt=""><img class="blk b2" src="img/block0.webp" alt=""><img class="blk b3" src="img/block4.webp" alt="">
+</header>
+<main>
+<section class="band play" id="ja-play">
+  <h2>あそびかた</h2>
+  <ol>
+    <li><img src="img/place_ja.webp" width="720" height="933" loading="lazy" alt="8×8の盤面にブロックを置くところ"><h3>おいて、そろえて、けす</h3><p>ブロックをドラッグして、8×8の盤面に置きます。たてか横の1列がうまると消えます。</p></li>
+    <li><img src="img/turn_ja.webp" width="720" height="933" loading="lazy" alt="盤面が回っているところ。もちうさが盤面を支えている"><h3>けすと、まわる！</h3><p>盤面がまわって、ブロックが新しい下に向かって落ちます。</p></li>
+    <li><img src="img/chain_ja.webp" width="720" height="933" loading="lazy" alt="「3れんさ！」と表示された盤面"><h3>ころがって れんさ！</h3><p>落ちた先でまた列がそろうと、連鎖になります。</p></li>
+  </ol>
+  <p class="note">時間制限はありません。むずかしさは、やさしい、ふつう、むずかしい、げきむずの4つから選べます。</p>
+</section>
+<section class="band dress" id="ja-dress">
+  <h2>もちうさを きせかえ</h2>
+  <p class="sub">あそんでためたコインで、服や小物、色を変えられます。もちうさをタップすると、ぴょんとはねます。</p>
+  <div class="row"><div><button type="button" aria-label="サンタぼう と あかいコート"><img src="img/santa.webp" width="440" height="527" loading="lazy" alt=""></button><p>サンタぼう と あかいコート</p></div><div><button type="button" aria-label="はなかんむり と はなワンピ"><img src="img/flower.webp" width="440" height="527" loading="lazy" alt=""></button><p>はなかんむり と はなワンピ</p></div><div><button type="button" aria-label="まじょのぼうし と ほしぞらワンピ"><img src="img/witch.webp" width="440" height="527" loading="lazy" alt=""></button><p>まじょのぼうし と ほしぞらワンピ</p></div><div><button type="button" aria-label="コックぼう と ボーダー"><img src="img/chef.webp" width="440" height="527" loading="lazy" alt=""></button><p>コックぼう と ボーダー</p></div><div><button type="button" aria-label="とんがりぼう と ふうせん"><img src="img/party.webp" width="440" height="527" loading="lazy" alt=""></button><p>とんがりぼう と ふうせん</p></div><div><button type="button" aria-label="ベレーぼう と まるメガネ"><img src="img/beret.webp" width="440" height="527" loading="lazy" alt=""></button><p>ベレーぼう と まるメガネ</p></div><div><button type="button" aria-label="てんしのわ と いちごワンピ"><img src="img/angel.webp" width="440" height="527" loading="lazy" alt=""></button><p>てんしのわ と いちごワンピ</p></div><div><button type="button" aria-label="ほしメガネ と きいろいジャンパー"><img src="img/star.webp" width="440" height="527" loading="lazy" alt=""></button><p>ほしメガネ と きいろいジャンパー</p></div></div>
+</section>
+<section class="band sky">
+  <h2>けしきも ブロックも かえよう</h2>
+  <p class="sub">海、宇宙、雪景色、ネオンなどのけしきや、ブロックの見た目、流れる曲も選べます。</p>
+  <div class="row"><div><img src="img/sky_umi_ja.webp" width="480" height="1042" loading="lazy" alt=""><p>うみ</p></div><div><img src="img/sky_space_ja.webp" width="480" height="1042" loading="lazy" alt=""><p>うちゅう</p></div><div><img src="img/sky_yuki_ja.webp" width="480" height="1042" loading="lazy" alt=""><p>ゆきげしき</p></div><div><img src="img/sky_neon_ja.webp" width="480" height="1042" loading="lazy" alt=""><p>ネオン</p></div></div>
+</section>
+<section class="band support" id="ja-support">
+  <div class="ask">
+    <img src="img/wave.webp" width="600" height="800" loading="lazy" alt="">
+    <div>
+      <h2>こまったときは</h2>
+      <p>「ころがりブロック」についての質問や不具合の連絡は、メールで受け付けています。</p>
+      <p><a class="mail" href="mailto:katsu3.app@gmail.com">katsu3.app@gmail.com</a></p>
+      <p>不具合のときは、端末の機種、OS のバージョン、起きたことを書いてください。</p>
+    </div>
+  </div>
+  <h2>よくある質問</h2>
+  <dl>
+    <div><dt>「広告削除」を買ったのに、広告が出ます。</dt><dd>購入の画面で「購入を ふくげん」を押してください。購入したときと同じ Apple Account または Google アカウントで使ってください。自分で選んで見る、ごほうびつきの動画広告は、購入後も残ります。</dd></div>
+    <div><dt>返金してほしいです。</dt><dd>返金は、App Store または Google Play の窓口で受け付けています。</dd></div>
+  </dl>
+</section>
+</main>
+<footer>
+  <nav aria-label="関連ページ"><a href="https://katsu3app.github.io/korogari-block/privacy/">プライバシーポリシー</a><a href="https://katsu3app.github.io/korogari-block/terms/">利用規約</a><a href="https://katsu3app.github.io/korogari-block/tokushoho/">特定商取引法に基づく表記</a></nav>
+  <p>© 2026 katsu3app</p>
+</footer>
+</section>
+<section class="page" id="en" lang="en">
+<header>
+  <nav aria-label="Menu"><a href="#en-play">How to play</a><a href="#en-dress">Dress up</a><a href="#en-support">Support</a><a class="lang" href="#ja" lang="ja">日本語</a></nav>
+  <div class="hero">
+    <div class="words">
+      <h1><img src="img/logo_en.webp" width="1040" height="384" alt="Korogari Block"></h1>
+      <p class="catch">Every clear spins the board!</p>
+      <p class="lead">A block puzzle where the direction of gravity changes each time you clear a line.</p>
+      <p class="soon">Coming to iPhone and Android</p>
+    </div>
+    <button class="star" type="button" aria-label="Make the bunny hop"><img src="img/hero.webp" width="600" height="800" alt="A happy white bunny"></button>
+  </div>
+  <i class="cloud a"></i><i class="cloud b"></i><i class="cloud c"></i>
+  <svg class="hill" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path fill="#dff1d6" d="M0 90Q330-40 760 70T1200 50V200H0Z"/><path fill="#cbeabf" d="M0 140Q420 40 800 110T1200 100V200H0Z"/></svg>
+  <img class="blk b1" src="img/block1.webp" alt=""><img class="blk b2" src="img/block0.webp" alt=""><img class="blk b3" src="img/block4.webp" alt="">
+</header>
+<main>
+<section class="band play" id="en-play">
+  <h2>How to play</h2>
+  <ol>
+    <li><img src="img/place_en.webp" width="720" height="933" loading="lazy" alt="Placing a block on the 8×8 board"><h3>Place, line up, clear</h3><p>Drag blocks onto the 8×8 board. Fill a row or a column to clear it.</p></li>
+    <li><img src="img/turn_en.webp" width="720" height="933" loading="lazy" alt="The board spinning, held up by a bunny"><h3>The board spins!</h3><p>Each clear turns the board, and the blocks fall toward the new “down”.</p></li>
+    <li><img src="img/chain_en.webp" width="720" height="933" loading="lazy" alt="A board showing “3-Chain!”"><h3>Tumble into chains!</h3><p>If they line up again where they land, you get a chain.</p></li>
+  </ol>
+  <p class="note">There is no timer. Choose from four levels: Easy, Normal, Hard, or Extreme.</p>
+</section>
+<section class="band dress" id="en-dress">
+  <h2>Dress up your bunny</h2>
+  <p class="sub">Use the coins you earn by playing to change its clothes, accessories, and color. Tap a bunny to make it hop.</p>
+  <div class="row"><div><button type="button" aria-label="Santa Hat and Red Coat"><img src="img/santa.webp" width="440" height="527" loading="lazy" alt=""></button><p>Santa Hat and Red Coat</p></div><div><button type="button" aria-label="Flower Crown and Floral Dress"><img src="img/flower.webp" width="440" height="527" loading="lazy" alt=""></button><p>Flower Crown and Floral Dress</p></div><div><button type="button" aria-label="Witch Hat and Starry Dress"><img src="img/witch.webp" width="440" height="527" loading="lazy" alt=""></button><p>Witch Hat and Starry Dress</p></div><div><button type="button" aria-label="Chef’s Hat and Striped Tee"><img src="img/chef.webp" width="440" height="527" loading="lazy" alt=""></button><p>Chef’s Hat and Striped Tee</p></div><div><button type="button" aria-label="Party Hat and Balloon"><img src="img/party.webp" width="440" height="527" loading="lazy" alt=""></button><p>Party Hat and Balloon</p></div><div><button type="button" aria-label="Beret and Round Glasses"><img src="img/beret.webp" width="440" height="527" loading="lazy" alt=""></button><p>Beret and Round Glasses</p></div><div><button type="button" aria-label="Halo and Berry Dress"><img src="img/angel.webp" width="440" height="527" loading="lazy" alt=""></button><p>Halo and Berry Dress</p></div><div><button type="button" aria-label="Star Glasses and Yellow Jacket"><img src="img/star.webp" width="440" height="527" loading="lazy" alt=""></button><p>Star Glasses and Yellow Jacket</p></div></div>
+</section>
+<section class="band sky">
+  <h2>Change scenery and blocks</h2>
+  <p class="sub">Pick from scenes such as the sea, space, snow, and neon, and change the look of the blocks and the music.</p>
+  <div class="row"><div><img src="img/sky_umi_en.webp" width="480" height="1042" loading="lazy" alt=""><p>Seaside</p></div><div><img src="img/sky_space_en.webp" width="480" height="1042" loading="lazy" alt=""><p>Space</p></div><div><img src="img/sky_yuki_en.webp" width="480" height="1042" loading="lazy" alt=""><p>Snowfield</p></div><div><img src="img/sky_neon_en.webp" width="480" height="1042" loading="lazy" alt=""><p>Neon</p></div></div>
+</section>
+<section class="band support" id="en-support">
+  <div class="ask">
+    <img src="img/wave.webp" width="600" height="800" loading="lazy" alt="">
+    <div>
+      <h2>Need help?</h2>
+      <p>For questions about Korogari Block or to report a problem, please email us.</p>
+      <p><a class="mail" href="mailto:katsu3.app@gmail.com">katsu3.app@gmail.com</a></p>
+      <p>When reporting a problem, please include your device model, OS version, and what happened.</p>
+    </div>
+  </div>
+  <h2>FAQ</h2>
+  <dl>
+    <div><dt>I bought “Remove Ads” but still see ads.</dt><dd>Tap “Restore Purchases” on the purchase screen, using the same Apple Account or Google account you bought it with. Optional video ads that give a reward remain after the purchase.</dd></div>
+    <div><dt>I would like a refund.</dt><dd>Refunds are handled by the App Store or Google Play.</dd></div>
+  </dl>
+</section>
+</main>
+<footer>
+  <nav aria-label="Related pages"><a href="https://katsu3app.github.io/korogari-block/privacy/">Privacy Policy</a><a href="https://katsu3app.github.io/korogari-block/terms/">Terms of Use</a></nav>
+  <p>© 2026 katsu3app</p>
+</footer>
+</section>
+<script>
+for(const b of document.querySelectorAll('button')){
+  b.addEventListener('click',()=>{b.classList.remove('hop');void b.offsetWidth;b.classList.add('hop')});
+  b.addEventListener('animationend',e=>{if(e.animationName==='hop')b.classList.remove('hop')});
+}
+</script>
+</body>
+</html>
