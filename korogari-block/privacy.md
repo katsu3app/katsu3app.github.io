@@ -7,7 +7,7 @@ permalink: /korogari-block/privacy/
 
 # ころがりブロック プライバシーポリシー
 
-施行日：2026年12月19日（2026年12月25日改定）
+施行日：2026年12月19日（2026年12月26日改定）
 
 katsu3app（以下「開発者」）は、スマートフォン向けゲーム「ころがりブロック」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。本アプリの利用条件は、[利用規約](../terms/)をご覧ください。
 
@@ -33,7 +33,7 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 - 途中まで遊んだゲームの状態（「つづきから」用）
 - 広告削除を購入したかどうか（iOS 版のみ）
 
-これらの情報は開発者に送信されません。本アプリを削除すると、端末内のデータも消えます。
+これらの情報は開発者に送信されません。iOS 版で Game Center にサインインしている場合だけ、難易度ごとのハイスコアが Apple に送信されます（4-3.）。本アプリを削除すると、端末内のデータも消えます。
 
 ## 4. 外部サービスへ送信される情報
 
@@ -44,8 +44,9 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 | Google LLC（Google AdMob、User Messaging Platform） | 広告ID（IDFA）などの端末の識別子、IPアドレス、おおまかな位置（国や地域の程度）、端末の種類、OS のバージョン、言語の設定、広告の表示やタップの記録、アプリの起動や動画の再生などの操作の記録、動作の診断情報（異常終了の記録、起動にかかった時間、動作が止まった割合、電池の消費など）、同意の選択 | 広告の配信、効果の測定、Google による分析とサービスの改善、不正の防止、同意の管理 |
 | Unity Technologies（Unity In-App Purchasing）※iOS 版のみ | 購入の記録（商品、価格、取引ID、レシートなど）、端末やアプリごとの識別子、アプリの起動などの記録、端末の種類、OS のバージョン、言語の設定、端末の起動時刻、ストレージの総容量、アプリのインストール日時、IPアドレスから推定した国 | 購入の処理、同じ購入の二重処理の防止、売上の集計、部品の動作に必要な記録 |
 | Apple Inc.（App Store）※iOS 版のみ | アプリ内課金の購入の記録 | 広告削除の購入と復元 |
+| Apple Inc.（Game Center）※iOS 版で、Game Center にサインインしている場合のみ | 難易度ごとのハイスコア、Game Center のプレイヤーの情報 | ランキングの表示 |
 
-送信される情報に、利用者の氏名や連絡先は含まれません。
+本アプリが送信する情報に、利用者の氏名や連絡先は含まれません。
 
 ### 4-1. 広告（Google AdMob）
 
@@ -58,7 +59,11 @@ katsu3app（以下「開発者」）は、スマートフォン向けゲーム�
 
 iOS 版では、広告を非表示にする「広告削除」をアプリ内課金で販売しています。支払いは Apple が処理します。開発者が、クレジットカード番号などの支払い情報を受け取ることはありません。本アプリは、購入が完了したかどうかの結果だけを使って、広告削除を有効にします。
 
-### 4-3. 各サービスのプライバシーポリシー
+### 4-3. ランキング（Game Center、iOS 版のみ）
+
+iOS 版では、Apple の Game Center を使って、難易度ごとのハイスコアのランキングを表示します。Game Center にサインインしている場合、ハイスコアは自動で登録され、Game Center のニックネームやアイコンとともに、ほかのプレイヤーに表示されることがあります。表示される範囲は、端末の「設定」アプリの Game Center で変更できます。サインインしていない場合、スコアは送信されず、本アプリはそのまま遊べます。開発者が、登録されたスコアを本アプリの外で集めたり、ほかの目的に使ったりすることはありません。
+
+### 4-4. 各サービスのプライバシーポリシー
 
 - Google のプライバシーポリシー：https://policies.google.com/privacy
 - Google による広告でのデータの使い方：https://policies.google.com/technologies/ads
@@ -107,7 +112,7 @@ iOS 版では、広告を非表示にする「広告削除」をアプリ内課�
 
 # Korogari Block Privacy Policy
 
-Effective date: December 19, 2026 (revised December 25, 2026)
+Effective date: December 19, 2026 (revised December 26, 2026)
 
 This policy explains how katsu3app ("the developer") handles information in the mobile game "Korogari Block" (ころがりブロック, "the app"). For the conditions of use, see the [Terms of Use](../terms/).
 
@@ -133,7 +138,7 @@ The app stores the following only on your device:
 - The state of an unfinished game, so you can continue it
 - Whether you have bought Remove Ads (iOS version only)
 
-None of this is sent to the developer. Deleting the app deletes this data.
+None of this is sent to the developer. Only if you are signed in to Game Center on the iOS version, your high score for each difficulty is sent to Apple (see 4-3). Deleting the app deletes this data.
 
 ## 4. Information sent to third-party services
 
@@ -144,8 +149,9 @@ The app includes code from the following third-party services. That code sends i
 | Google LLC (Google AdMob, User Messaging Platform) | Device identifiers such as the advertising ID (IDFA), IP address, approximate location (country or region), device model, OS version, language, records of ads shown and tapped, interactions such as app launches and video views, diagnostic information (crash logs, launch time, hang rate, energy use, and so on), your consent choices | Serving and measuring ads, analytics and service improvement by Google, preventing fraud, managing consent |
 | Unity Technologies (Unity In-App Purchasing), iOS version only | Purchase records (product, price, transaction ID, receipt, and so on), device and app identifiers, session records such as app launches, device model, OS version, language, device boot time, total storage capacity, app installation date and time, country estimated from your IP address | Processing purchases, preventing the same purchase from being processed twice, revenue reporting, records needed to run the component |
 | Apple Inc. (App Store), iOS version only | In-app purchase records | Buying and restoring Remove Ads |
+| Apple Inc. (Game Center), iOS version only, if you are signed in to Game Center | Your high score for each difficulty, your Game Center player information | Showing the leaderboards |
 
-None of this includes your name or contact details.
+The app does not send your name or contact details.
 
 ### 4-1. Advertising (Google AdMob)
 
@@ -158,7 +164,11 @@ The app shows ads so it can be free to play.
 
 The iOS version sells "Remove Ads" as an in-app purchase. Payment is handled by Apple. The developer never receives your payment details, such as credit card numbers; the app only uses the result of whether the purchase was completed to turn off ads.
 
-### 4-3. Third-party privacy policies
+### 4-3. Leaderboards (Game Center, iOS version only)
+
+The iOS version uses Apple's Game Center to show high-score leaderboards for each difficulty. If you are signed in to Game Center, your high scores are submitted automatically and may be shown to other players together with your Game Center nickname and avatar. You can change who sees your profile in Game Center in your device's Settings app. If you are not signed in, no scores are sent and you can play as usual. The developer does not collect submitted scores outside the app or use them for any other purpose.
+
+### 4-4. Third-party privacy policies
 
 - Google Privacy Policy: https://policies.google.com/privacy
 - How Google uses data in ads: https://policies.google.com/technologies/ads

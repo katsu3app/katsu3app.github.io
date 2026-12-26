@@ -7,7 +7,7 @@ permalink: /korogari-block/terms/
 
 # ころがりブロック 利用規約
 
-施行日：2026年12月19日（2026年12月25日改定）
+施行日：2026年12月19日（2026年12月26日改定）
 
 この利用規約（以下「本規約」）は、katsu3app（以下「開発者」）が提供するスマートフォン向けゲーム「ころがりブロック」（以下「本アプリ」）を利用するときの条件を定めるものです。本規約は、開発者と利用者との間の契約の内容となります。本アプリを利用する前に、本規約をお読みください。
 
@@ -37,7 +37,9 @@ permalink: /korogari-block/terms/
 
 ## 6. データについて
 
-- ゲームのデータは、利用者の端末の中だけに保存されます。開発者のサーバーには保存されません。
+- ゲームのデータは、利用者の端末の中に保存されます。開発者のサーバーには保存されません。
+- iOS 版で Game Center にサインインしている場合は、難易度ごとのハイスコアが Apple の Game Center に登録され、ランキングでほかのプレイヤーに表示されることがあります。Game Center の利用には、Apple の規約が適用されます。
+- 不正な方法で登録されたと合理的に判断できるスコアは、ランキングから削除することがあります。
 - 本アプリの削除、端末の故障や紛失、バックアップがないことなどでデータが消えた場合、開発者はデータを元に戻すことができません。
 - 情報の取り扱いと、機種変更のときのデータの移行については、[プライバシーポリシー](../privacy/)をご覧ください。
 
@@ -46,7 +48,7 @@ permalink: /korogari-block/terms/
 本アプリの利用にあたって、次のことをしないでください。
 
 - 本アプリを改造したり、解析したりすること（法律で認められる範囲を除きます）
-- 不正なツールなどを使って、コインやスコア、購入の状態を書き換えること
+- 不正なツールなどを使って、コインやスコア、ランキング、購入の状態を書き換えること
 - 本アプリやその画像、音楽などを複製したり、再配布したりすること
 - 法律や公序良俗に反すること
 
@@ -86,7 +88,7 @@ permalink: /korogari-block/terms/
 
 # Korogari Block Terms of Use
 
-Effective date: December 19, 2026 (revised December 25, 2026)
+Effective date: December 19, 2026 (revised December 26, 2026)
 
 These terms of use ("the Terms") set out the conditions for using the mobile game "Korogari Block" (ころがりブロック, "the app") provided by katsu3app ("the developer"). The Terms form the agreement between the developer and you. Please read them before using the app.
 
@@ -116,7 +118,9 @@ The app is offered only in the countries and regions the developer selects in ea
 
 ## 6. Your data
 
-- Game data is stored only on your device, not on any server run by the developer.
+- Game data is stored on your device, not on any server run by the developer.
+- If you are signed in to Game Center on the iOS version, your high score for each difficulty is submitted to Apple's Game Center and may be shown to other players on the leaderboards. Apple's terms apply to your use of Game Center.
+- Scores that can reasonably be judged to have been submitted by improper means may be removed from the leaderboards.
 - If your data is lost, for example because you deleted the app, your device broke or was lost, or you had no backup, the developer cannot restore it.
 - For how information is handled and how to move your data to a new device, see the [Privacy Policy](../privacy/).
 
@@ -125,7 +129,7 @@ The app is offered only in the countries and regions the developer selects in ea
 When using the app, do not:
 
 - Modify or reverse engineer the app (except as permitted by law)
-- Use cheating tools or similar means to change coins, scores, or purchase status
+- Use cheating tools or similar means to change coins, scores, leaderboards, or purchase status
 - Copy or redistribute the app or its images, music, or other content
 - Do anything that violates the law or public order and morals
 
