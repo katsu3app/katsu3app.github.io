@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ぽちぽち血圧体重</title>
-<meta name="description" content="血圧と体重を、電卓のような大きなテンキーで入力できる記録手帳アプリ。大きな文字の表を、診察でそのまま先生に見せられます。">
+<meta name="description" content="大きな文字と、できるだけ少ない操作で記録できる、血圧と体重の手帳アプリ。大きな文字の表を、診察でそのまま先生に見せられます。">
 <meta property="og:title" content="ぽちぽち血圧体重">
-<meta property="og:description" content="テンキーで簡単、先生に見せる記録手帳">
+<meta property="og:description" content="大きな文字とかんたん操作の記録手帳">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://katsu3app.github.io/pochipochi-bp/">
 <meta property="og:image" content="https://katsu3app.github.io/pochipochi-bp/img/og.jpg">
@@ -72,6 +72,7 @@ section{padding-block:clamp(60px,9vw,108px)}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:560px;margin:auto}
 .duo .phone{border-width:7px}
 figcaption{text-align:center;font-size:15px;line-height:1.5;color:var(--soft);margin-top:12px}
+.why{background:var(--ink);color:#fff}.why .w{max-width:900px}.why p{font-size:clamp(21px,3.4vw,27px);line-height:1.75;margin-top:22px;text-wrap:pretty}.why .by{font-size:16px;line-height:1.7;color:#c9d8e8}
 .doc{background:var(--pale)}
 .tab{border:12px solid var(--ink);border-radius:26px;overflow:hidden;max-width:520px;margin:auto}
 .facts{border-top:2px solid var(--ink);margin-top:44px}
@@ -119,8 +120,8 @@ footer a{text-underline-offset:4px;padding-block:4px}
   <div class="intro">
     <img src="img/icon.png" width="360" height="360" alt="">
     <h1><span class="k">ぽちぽち</span><span class="k">血圧体重</span></h1>
-    <p class="catch r"><span class="k">テンキーで簡単、</span><span class="k">先生に見せる記録手帳</span></p>
-    <p class="lead">大きな文字で見やすく、大きなボタンで入力しやすい記録アプリです。血圧計や体重計の数字を、電卓のように入力するだけ。たまった記録は、診察でそのまま見せられます。</p>
+    <p class="catch r"><span class="k">大きな文字と</span><span class="k">かんたん操作の記録手帳</span></p>
+    <p class="lead">血圧計や体重計の数字を、電卓のようにぽちぽち押していくだけ。たまった記録は大きな文字の表になり、診察でそのまま見せられます。</p>
     <p class="soon r"><span class="k">App Store で近日公開</span><span class="k">（iPhone・iPad）</span></p>
   </div>
   <div class="pad" role="group" aria-labelledby="padt">
@@ -139,11 +140,18 @@ footer a{text-underline-offset:4px;padding-block:4px}
   </div>
 </div></div>
 
+<section class="why"><div class="w">
+  <h2><span class="k">メガネをかけなくても、</span><span class="k">入力できるように</span></h2>
+  <p>私は、寝る前や起きたときに、メガネをかけなくても血圧を入力できるように、このアプリを作りました。だから、文字とボタンは大きく、操作はできるだけ少なくしています。</p>
+  <p>診察で先生に見せる記録も、どなたにも読みやすい大きな文字の表にしました。</p>
+  <p class="by">開発者 katsu3app<br>見え方には個人差があります。</p>
+</div></section>
+
 <section id="show"><div class="w split">
   <div>
     <h2><span class="k">大きな文字とボタンで、</span><span class="k">見やすく、</span><span class="k">入力しやすく</span></h2>
     <p>入力した数字は、画面の上に大きく出ます。ボタンも大きくして、押しやすくしました。「決定」を押すたびに次の欄へ進み、最高血圧、最低血圧、心拍数をつづけて入力できます。</p>
-    <p>2回、3回とはかったときは、平均を自動で計算して保存します。</p>
+    <p>血圧を2回、3回とはかったときは、平均を自動で計算して保存します。</p>
     <p>体重も同じテンキーで、小数第1位まで記録できます。朝と晩は、はかった時刻から自動で分かれます。</p>
   </div>
   <div class="duo">
@@ -195,7 +203,7 @@ footer a{text-underline-offset:4px;padding-block:4px}
     <div>
       <h3>通院用レポート</h3>
       <p style="margin-top:12px">選んだ期間の記録を、1つのPDFにまとめます。印刷して、診察に持っていくこともできます。</p>
-      <p>載せる項目は自分で選べます。先生に見せたいものだけを印刷できます。</p>
+      <p>載せる項目は自分で選べます。選んだ項目だけが出力されるので、先生に見せたいものだけを印刷できます。</p>
       <ul class="pick"><li>期間のまとめ</li><li>推移グラフ</li><li>週ごとの平均</li><li>記録の一覧</li><li>体重</li></ul>
     </div>
     <div class="phone"><img src="img/report.webp" width="660" height="1434" loading="lazy" alt="通院用レポートの画面。期間のまとめ、推移グラフ、週ごとの平均が載っている"></div>
