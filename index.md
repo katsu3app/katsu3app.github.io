@@ -13,7 +13,7 @@ title: katsu3app
   - [利用規約 / Terms of Use](korogari-block/terms/)
   - [特定商取引法に基づく表記](korogari-block/tokushoho/)
 - ぽちぽち血圧体重（App Store での公開を準備中）
-  - [サポート](pochipochi-bp/)
+  - [アプリの紹介・サポート](pochipochi-bp/)
   - [プライバシーポリシー](pochipochi-bp/privacy/)
   - [利用規約](pochipochi-bp/terms/)
   - [特定商取引法に基づく表記](pochipochi-bp/tokushoho/)
