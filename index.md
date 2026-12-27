@@ -17,6 +17,10 @@ title: katsu3app
   - [プライバシーポリシー](pochipochi-bp/privacy/)
   - [利用規約](pochipochi-bp/terms/)
   - [特定商取引法に基づく表記](pochipochi-bp/tokushoho/)
+- とっておき図鑑（App Store での公開を準備中）
+  - [アプリの紹介・サポート](totteoki-zukan/)
+  - [プライバシーポリシー](totteoki-zukan/privacy/)
+  - [特定商取引法に基づく表記](totteoki-zukan/tokushoho/)
 
 ## お問い合わせ / Contact
 
