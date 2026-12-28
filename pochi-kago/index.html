@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ポチかご - お買い物メモ｜サポート</title>
+<meta name="description" content="買うものをメモして、買ったらポチッとチェック。iPhone用のかわいいお買い物リストの使い方とお問い合わせ先です。">
+<meta property="og:title" content="ポチかご - お買い物メモ">
+<meta property="og:description" content="買うものをメモして、買ったらポチッとチェック。">
+<meta property="og:image" content="https://katsu3app.github.io/pochi-kago/img/icon.png">
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
+<style>
+@font-face{font-family:Maru;font-weight:900;font-display:swap;src:url(img/mplus-black.woff2) format("woff2")}
+:root{color-scheme:light;--ink:#5a2e3a;--deep:#c93a62;--soft:#ffe1e8;--dot:#ffdce4;--bg:#fff0f3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:var(--bg) radial-gradient(var(--dot) 4px,transparent 4.5px) 0 0/34px 34px;
+ font:16px/1.85 "Hiragino Maru Gothic ProN",-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+h1,h2,h3,p,figure,ol{margin:0;padding:0}
+[lang=ja] :is(p,h2,h3,summary,small){word-break:auto-phrase;line-break:strict}
+header p,.steps p,.contact :is(p,small){text-wrap:balance}
+h1,h2,h3,summary,.button{font-family:Maru,"Hiragino Maru Gothic ProN",sans-serif;font-weight:900}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--deep)}
+section,header{max-width:1000px;margin:auto;padding:0 20px}
+header{display:grid;justify-items:center;text-align:center;padding-top:40px}
+header .usagi{height:210px;width:auto}
+h1{font-size:clamp(52px,15vw,84px);line-height:1.2;color:var(--deep);-webkit-text-stroke:.16em #fff;paint-order:stroke fill}
+.catch{font-family:Maru,"Hiragino Maru Gothic ProN",sans-serif;font-weight:900;font-size:clamp(20px,5.6vw,28px);line-height:1.5;margin-top:4px}
+.lead{margin-top:10px;max-width:28em}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:8px 28px;border-radius:99px;background:var(--deep);color:#fff;text-decoration:none;font-size:18px}
+header .button{margin-top:22px}
+h2{font-size:clamp(26px,7vw,36px);line-height:1.4;text-align:center;margin:76px 0 24px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.steps li{background:#fff;border-radius:28px;padding:24px 20px 0;text-align:center;overflow:hidden;display:flex;flex-direction:column}
+.steps h3{font-size:22px;line-height:1.5}
+.steps p{font-size:15px;line-height:1.7;margin:4px 0 18px}
+.steps img{width:min(220px,80%);margin:auto auto 0;border-radius:26px 26px 0 0;border:6px solid var(--soft);border-bottom:0}
+.friends{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:center}
+.friends figure{border-radius:28px;padding:22px 8px 16px}
+.friends img{height:130px;width:auto;margin:auto}
+.friends figcaption{font-size:15px;line-height:1.5;margin-top:10px}
+details{background:#fff;border-radius:22px;margin-bottom:12px}
+summary{list-style:none;cursor:pointer;display:flex;gap:12px;align-items:center;justify-content:space-between;min-height:60px;padding:12px 20px;font-size:17px;line-height:1.5}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:11px;height:11px;border:solid var(--deep);border-width:0 3px 3px 0;border-radius:2px;transform:translateY(-3px) rotate(45deg)}
+details[open] summary::after{transform:translateY(3px) rotate(225deg)}
+details p{padding:0 20px 18px}
+summary:focus-visible,a:focus-visible{outline:3px solid var(--deep);outline-offset:3px;border-radius:22px}
+.faq,.contact{max-width:720px}
+.contact div{background:#fff;border-radius:28px;padding:28px 22px;text-align:center}
+.contact .button{margin:18px 0 14px;font-size:17px}
+.contact small{display:block;font-size:14px;line-height:1.7}
+footer{text-align:center;font-size:15px;padding:56px 20px 40px;line-height:2.4}
+footer a{margin:0 8px;white-space:nowrap}
+@media(max-width:720px){
+ .steps{grid-template-columns:1fr}
+ .steps img{width:230px;aspect-ratio:1/1.25;object-fit:cover;object-position:top}
+ .friends{gap:8px}.friends img{height:96px}.friends figcaption{font-size:13px}
+ h2{margin-top:60px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<img class="usagi" src="img/usagi.png" alt="手をあげているうさぎ">
+<h1>ポチかご</h1>
+<p class="catch">買ったら、ポチッとチェック。</p>
+<p class="lead">iPhone用のかわいいお買い物リストです。無料で使えて、会員登録もいりません。</p>
+<a class="button" href="#contact">お問い合わせ</a>
+</header>
+
+<main>
+<section>
+<h2>つかいかた</h2>
+<ol class="steps">
+<li><h3>1. 買うものをメモ</h3><p>品名を入れて「＋」を押すだけ。続けて登録できます。</p><img src="img/list.webp" alt="買うものの一覧の画面" width="440" height="957"></li>
+<li><h3>2. 値段もメモ</h3><p>売り場で値段を入れると、合計がわかります。</p><img src="img/price.webp" alt="価格を入れる画面" width="440" height="957"></li>
+<li><h3>3. 丸いボタンをポチッ</h3><p>買ったものは、日付ごとに残ります。「もう一度買う」で、また買うものに入ります。</p><img src="img/purchased.webp" alt="買ったものの画面" width="440" height="957"></li>
+</ol>
+</section>
+
+<section>
+<h2>えらべる3つの見た目</h2>
+<div class="friends">
+<figure style="background:#ffdce4"><img src="img/usagi.png" alt="うさぎ"><figcaption>いちごミルク</figcaption></figure>
+<figure style="background:#fbe6b4"><img src="img/kuma.png" alt="かごを持ったくま"><figcaption>はちみつくま</figcaption></figure>
+<figure style="background:#cdebe0"><img src="img/neko.png" alt="おすわりしたねこ"><figcaption>ミントねこ</figcaption></figure>
+</div>
+</section>
+
+<section class="faq">
+<h2>よくある質問</h2>
+<details open><summary>まちがえてチェックしました</summary><p>チェックした直後は、画面の下に出る「取り消す」で戻せます。時間がたったあとは、「買ったもの」を開いて「戻す」を押してください。</p></details>
+<details><summary>前に買ったものを、また買いたいです</summary><p>「買ったもの」を開いて「もう一度買う」を押すと、記録を残したまま、買うものに入ります。引き継ぐのは品名と数量だけで、値段と支払い方法は空になります。</p></details>
+<details><summary>合計に入っていない品があります</summary><p>値段をメモしていない品は、合計に入りません。品の右にある「¥ メモ」を押して、1個の価格を入れてください。</p></details>
+<details><summary>順番を変えたいです</summary><p>品を長押ししてから、上下に動かしてください。</p></details>
+<details><summary>チェックのボタンを左に置けますか</summary><p>置けます。右上の歯車を押し、「チェックボタンの位置」で「左」を選んでください。</p></details>
+<details><summary>支払い方法を増やしたいです</summary><p>右上の歯車を押し、「支払い方法」の「追加・削除・並べ替え」を開いてください。</p></details>
+<details><summary>このアプリで支払いはできますか</summary><p>できません。支払い方法は、メモとして残すだけの機能です。</p></details>
+<details><summary>家族と同じ一覧を見られますか</summary><p>いまの版ではできません。登録した内容は、お使いのiPhoneの中だけに保存されます。</p></details>
+<details><summary>機種変更をしても、メモは残りますか</summary><p>iCloudバックアップからの復元か、クイックスタートで移行すると残ります。アプリを削除すると、メモも消えます。</p></details>
+<details><summary>広告を消せますか</summary><p>いまの版では消せません。</p></details>
+</section>
+
+<section class="contact" id="contact">
+<h2>お問い合わせ</h2>
+<div>
+<p>質問や不具合は、メールでお知らせください。</p>
+<a class="button" href="mailto:katsu3.app@gmail.com">katsu3.app@gmail.com</a>
+<small>不具合のときは、iPhoneの機種、iOSのバージョン、起きたことを書いてください。</small>
+</div>
+</section>
+</main>
+
+<footer>
+<a href="privacy/">プライバシーポリシー</a><a href="terms/">利用規約</a><br>© 2026 katsu3app
+</footer>
+</body>
+</html>
