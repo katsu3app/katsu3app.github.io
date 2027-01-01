@@ -17,6 +17,10 @@ footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;margi
 .hero h1{font-size:clamp(32px,8.6vw,52px);color:#7c2946}
 .hero .catch{font-size:clamp(18px,4.8vw,23px);line-height:1.6;margin-top:8px;color:#7c2946}
 .hero .lead{max-width:30em;margin-top:16px;color:#59313f}
+.store{margin-top:22px}
+.store a{display:inline-block;padding:13px 30px;border-radius:99px;background:var(--deep);color:#fff;text-decoration:none;font-size:18px;font-weight:600}
+.store a:hover{background:#8b2f50}
+.store span{display:block;margin-top:10px;font-size:14px;line-height:1.7;color:#59313f}
 .tabs{position:sticky;top:0;z-index:2;background:var(--base);display:flex;justify-content:center;gap:6px;padding:0 12px 10px}
 .tabs a{flex:0 1 170px;padding:10px 6px 9px;text-align:center;text-decoration:none;color:var(--ink);border-radius:0 0 16px 16px;font-size:15px;line-height:1.5}
 .tabs a:nth-child(1){background:#ffe19a}.tabs a:nth-child(2){background:#d9cbf8}.tabs a:nth-child(3){background:#b5e3cc}
